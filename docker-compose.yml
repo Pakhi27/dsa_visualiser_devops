@@ -1,0 +1,8 @@
+version: "3.8"
+services:
+  dsa-visualizer:
+    build: .
+    image: yourdockerhubuser/dsa-visualizer:latest
+    ports:
+      - "80:80"
+    restart: unless-stopped
